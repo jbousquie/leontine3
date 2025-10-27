@@ -1,6 +1,7 @@
-# Leontine
+# Leontine3
 
 A modern, responsive client application for audio transcription using the WhisperX API.
+Coded with Rust and [Leptos](https://leptos.dev).
 
 ## Project Goals
 
